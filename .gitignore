@@ -1,0 +1,17 @@
+# Configuração local do Firebase: não versionar.
+google-services.json
+**/google-services.json
+
+# Dados locais do Android Studio e do Gradle.
+.gradle/
+.idea/
+.kotlin/
+build/
+**/build/
+local.properties
+*.iml
+captures/
+.DS_Store
+*.hprof
+*.apk
+*.aab

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#152443</color>
+    <color name="navy_deep">#111D35</color>
+    <color name="primary">#5268DE</color>
+    <color name="primary_dark">#3B50B4</color>
+    <color name="primary_soft">#EBEEFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="background">#F7F8FC</color>
+    <color name="muted">#7D8498</color>
+    <color name="line">#E8EBF3</color>
+    <color name="red">#D0475C</color>
+    <color name="green">#23866B</color>
+</resources>
